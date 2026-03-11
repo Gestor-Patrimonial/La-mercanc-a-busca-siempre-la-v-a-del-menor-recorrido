@@ -1,1 +1,2 @@
-# La-mercanc-a-busca-siempre-la-v-a-del-menor-recorrido
+# La-mercancía-busca-siempre-la-vía-del-menor-recorrido
+Con excepción pues de estas mercancías el comercio importador no ha sido jamás actividad que Buenos Aires haya permitido compartir con algunos de los otros puertos. Pero con el mismo sentido exclusivista que el Estado Nacional ha aplicado a la importación, ha prescindido de la exportación, que no paga derechos. Pero si el Estado Nacional prescinde de toda intervención en el embarque de productos nacionales, esa actitud no era compartida por Buenos Aires. 
